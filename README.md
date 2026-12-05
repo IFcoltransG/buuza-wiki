@@ -1,3 +1,5 @@
+# [MIGRATED TO CODEBERG 2026-12-05](https://codeberg.org/IFcoltransG/buuza-wiki)
+
 # [BUUZA!! Wiki](https://ifcoltransg.github.io/buuza-wiki/)
 This repo contains the [wiki](https://ifcoltransg.github.io/buuza-wiki/) for the webcomic [BUUZA!!](https://tapas.io/series/BUUZA/info) by [Shazleen Khan](https://linktr.ee/neonlanterns.jpeg).
 
